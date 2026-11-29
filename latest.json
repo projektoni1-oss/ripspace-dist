@@ -1,15 +1,15 @@
 {
-    "version": "1.5.3",
-    "notes": "RIPSPACE 1.5.3 — исправлены превью: хост img.xbooru.com добавлен в список разрешённых для прокси, превью danbooru-фолбэка снова загружаются в каталоге и вьювере.",
-    "pub_date": "2026-11-10T23:03:07.685Z",
+    "version": "1.5.4",
+    "notes": "RIPSPACE 1.5.4 — поиск по автору для XVideos: новое поле «Автор» на главной и в каталоге, выдача фильтруется по имени автора (можно вместе с запросом); на Danbooru и Rule34 поле неактивно.",
+    "pub_date": "2026-11-29T22:28:16.274Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGxoQkVuTDREUFFyK2lGTzNRTm9Bc3lpREtUcDZWTE1xZ2YrV0dVT0lkTXZYUUxFQ1krQUE5bndiWm5XNnV1amhvVVpISFR2WVA3TmZzZndueTVTaXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzUxNzI4CWZpbGU6UklQU1BBQ0VfMS41LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4zCko5R2RLcW5MOFRRRThqdVJubDJQUU9Cb0M2dEtSYUdhN2M3a2hxcGZTUExuS2pwMFBCMjVUY05uay9UNDd5SnZxd25YZFJVTHQxSnhLTVAzZlFQWURRPT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.3_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGxiL2hBUHl3amZBNlhoazlqQ3diWXZpemU0bGhSYkNNNGV3aTlJelIvRG5vdWFIQkNVRm9CekNFWjJ4N1paMzNKUmFJMEhZR2RMRkIvV2t0SGladWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkxMjY3CWZpbGU6UklQU1BBQ0VfMS41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS40Cm12bVR0WWloZzRWUlRjcTcxN0JlaXl1Y0pOTHZVdnVCZDlHZDdzZW02K2VoWmhBTHYrR3F0SkFkYXhMYklNSTRzL1BTei90a2F1RzFLVzhGQndXMkN3PT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.4_x64-setup.exe"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHBlMDdRbEpMcHJOWlY4SEkrKy9tOUYzWEcydExTM3dIR01KandyS1NQY1dtY1BnYi9EQVFvYVNNSnFDZXJCTWpoRllNU2V5Vlg2djVpRTNSS0ZzcWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzUxNzI4CWZpbGU6UklQU1BBQ0VfMS41LjNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS4zCnJpdHRZdCtYb0tuV09sYThKaFpGdUw1WG9CYTdDTDcxK0NvR0llVXQrNDltcHFXanBkUnl1Q1dGVC9HTlQ3ZzZydTYwK3BXblFWUTMwR2dQMHVTMkJnPT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.3_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHJQM3gwdTRZczZHSytxK3VCNVd4N04rUFN6T2ptTzFKT1VidDE3YTNSTFdSLzRhMDd3OEpwL3dnNy8yNzJwNk83NElDUzZoejZocXNuVDhsUmlDV2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkxMjY3CWZpbGU6UklQU1BBQ0VfMS41LjRfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS40ClNjNXNtYlRPVWxzcmZIV0dNM2hRS09ZOGhGUGF5by8xcWNWUW9JTDZtTGM3M1h1ejFpbVEzUFFIU21PSTlQdGNITWlNUXNPbnJIUFllNDFUYXhuaUJRPT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.4_x64_en-US.msi"
         }
     }
 }
