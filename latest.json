@@ -1,15 +1,15 @@
 {
-    "version": "1.5.6",
-    "notes": "RIPSPACE 1.5.6 — убран возрастной экран: приложение открывается сразу на главной. В шапке рядом с «ПАТЧИ» появилась кнопка «СБРОС» — возвращает заводские настройки (тема, набор иконок, навигация, дебаг и исключённые теги).",
-    "pub_date": "2026-11-29T23:03:36.092Z",
+    "version": "1.5.7",
+    "notes": "RIPSPACE 1.5.7 — починена пустая главная: если окно стартовало свёрнутым или скрытым, анимация появления не успевала отработать, и логотип с заголовком оставались невидимыми (виден был только нижний статус источников). Теперь герой главной раскрывается принудительно и повторно проверяется при возврате к окну.",
+    "pub_date": "2026-11-29T23:26:14.173Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGhSQU1EYVhFaE9DdTN2a2haNXJyMGpYc3U5dWl3RFNlWitKZmZkQWN0Zk9IQk5sLzkyZStmYzVSQ0MyKys1NElGRmwrQzRVWldrck02c3ROOW5HaFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkzMzkwCWZpbGU6UklQU1BBQ0VfMS41LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS42ClREUzlFc25vaFhDMVlYUmQzSDBuRStuODJ3NmdvY0NBWDFoYkhpODlMcWtQQXI3NkFsaUtYWUl0cS9HMHFZc2tzWkgyRzNOQmQvSjUyMjFXNFJ5RURnPT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.6_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGc3T1YzNTNMVlRZVWk4SkVUZ1l1cUNlcklwTWE5VENVQnVBUVIzSHBmaHVCTzkvWlAwNlJwemVxLzF4Nm1BS1JiUkdHaDJiZURkTUhxOXh1MGxxZlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk0NzUxCWZpbGU6UklQU1BBQ0VfMS41LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS43CnE2cHh4dHJrUklPMVhqSEZpNlk0Z1ZNeUNqVndsZEk2bFQxeXQ3UWxXVkd2VFF5SXFpYk9UYU8wcFgzT0k5NDZFb1FwQjhMeGJFeFlPbnB0QUlhSENBPT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.7_x64-setup.exe"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZG5rZWRCK3JCWHhUTVBtQ1Y5bzQ0TzRFc0llV0VpQnp3OEFTK2dKOTBLS1FMM0FmL1d6UmloWUF1S3RobVluWFRTR2MvUG1jMUpqOWNkQ284MUUxRFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkzMzkwCWZpbGU6UklQU1BBQ0VfMS41LjZfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS42CmFaQzhpaVJtQW5Mbkg5ckd3L3lrYnZucmh4RDgrWDhiMFlNeWp3REJCM3Q2M3NsTlBQQjEwV202WmZhdGRhVmVtc1NBNlE0VUgvLzRKTU85R1pqTEJ3PT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.6_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGhRbERWSzdabUEyVVpVQlpTbDdxaFd2YVNYTXlDT3VVd0NHaEdkSXE1SFR6aDl3OXd3MW9RVlpwZko5cTRSYVZYeWZpOXg2c2NYak52TmtZWGwySFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk0NzUxCWZpbGU6UklQU1BBQ0VfMS41LjdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS43CklwSnZ4SW03bU5hU2U2bVorUG1TL2pUaUcvd1lQYTV2aTJydlZvRjNQYmVvcVpUc214Q2h4NlRqOThTWUFrdERBNyswYXd1b3d2RjBaUlBocmx4bERnPT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.7_x64_en-US.msi"
         }
     }
 }
