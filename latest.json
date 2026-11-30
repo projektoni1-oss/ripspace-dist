@@ -1,15 +1,15 @@
 {
-    "version": "1.5.9",
-    "notes": "RIPSPACE 1.5.9 — самодиагностика: приложение перехватывает ошибки скриптов и промисов, замеряет время ключевых функций, снимает состояние интерфейса (видимость, прозрачность, размеры блоков, тема, настройки) и сохраняет последние снимки в state.json; события видны в окне «Дебаг».",
-    "pub_date": "2026-11-30T00:09:26.335Z",
+    "version": "1.5.10",
+    "notes": "RIPSPACE 1.5.10 — сервер больше не «зависает незаметно»: слушает оба loopback-адреса (127.0.0.1 и ::1), оболочка проверяет, что на порту отвечает именно её процесс, добивает зависший и автоматически перезапускает сервер, а затем перезагружает интерфейс. В шапке рядом с «СБРОС» появился индикатор состояния сервера: OK / ВИСИТ / НЕТ — клик перезапускает вручную.",
+    "pub_date": "2026-11-30T13:12:26.233Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGtKTVZJTjd5MFJCYVlNUGFCTWc3Qk41YVNJUlM1N01SUUtTd2xqZVNVTi9jQUo4eEF5SnlmNkNJcURFZGNUSlJMaUZIUDlWcmJVZ0czTWtQL1ozR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MzI3CWZpbGU6UklQU1BBQ0VfMS41LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS45CnFON2JGZHJPQWxJYm8vVDVZZnBIWWdVWXlSNzYyK2w1cG5PUlpFNFUyQkRjWU9DWGsveFN1S3Z1Ylc0dU5Ldnk2MWJBVmxhSm1rWnVqRC9EZE9nVUFnPT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.9_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZG9WRHlDODl5dk4vZnpvWFNzZ1lIVEFtNjJ3d3lVVktRT2FvSkVvM01OcE5PTkQwMWJwWDJLc3BNVTRlbUFPZFJZUFk0b1pVbWI2NnRrOUptd0pIRGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0MjIzCWZpbGU6UklQU1BBQ0VfMS41LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjUuMTAKem9UelpBVE53ZEsrM09tS3dNQXhBYUhkSUs3dUZFcDZHZHBBZFNpUXVDUXJRY1NUdFdURnlVVU9OeFFyaDVvVzlZb2x5NFRwY2V5V25xRTNOSjJoRGc9PQo=",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.10_x64-setup.exe"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZG9xRVFCRDlBNlY0VUk3Y1dGRU9kbXJqN2hrMHIyWnMvRmNBVXZVWmlZSVFna04xSmlqbjhPK0l6ejdkYU5oeUR2cFlWQWdJcTVDUVVtbVNzVEdBMmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MzI3CWZpbGU6UklQU1BBQ0VfMS41LjlfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS45Ci9kaHlPclpCMWtuK2lHNFNSMGx3RFl3TTVESVZESW5SK0VoMS9IMEZYdi90alZ3MWlpRzQrZkhpakF5Wktjc1pJZmw3VDM2NTBHQlJRMzRDbjVGZURBPT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.9_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGhQME1JOExMTUtwK0t4c1JOblVIRFJkbjNtMXgvVDhjOUxudDNTbEI2K2JWUjdjQkZpR3RLaGJSMXljczhURm91SnZaMCsxVjlrTFBYWHRSRUxhaFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0MjIzCWZpbGU6UklQU1BBQ0VfMS41LjEwX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjUuMTAKNjBFSDJKTURjNE5HMEhmcmJVazVIWU9WakJ4aG5JT2gxQjNrenM1TkFVV0V5K25sSTdaSkorbVYzdCtnYUZDZ2VRWi9nK3BoNEZFQUNWUUt4endoRFE9PQo=",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.10_x64_en-US.msi"
         }
     }
 }
