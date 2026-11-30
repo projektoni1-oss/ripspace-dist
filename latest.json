@@ -1,15 +1,15 @@
 {
-    "version": "1.5.11",
-    "notes": "RIPSPACE 1.5.11 — оформление окна теперь выбирается: «Рамка» (статус сервера вертикальной вкладкой на левом краю, контент в скруглённом кадре со срезом угла) или «Классика» (прежняя строгая раскладка). Настройка лежит в параметрах и запоминается. Источников стало больше: Gelbooru, TBIB и Xbooru ищутся наравне с Danbooru, Rule34 и XVideos, с теми же превью и метаданными. Посторонние теги отсекаются фильтром, а свои исключения по-прежнему задаются в каталоге.",
-    "pub_date": "2026-11-30T14:04:07.434Z",
+    "version": "1.5.12",
+    "notes": "Оформление окна\n• Статус сервера теперь живёт вертикальной вкладкой за пределами окна приложения: видно, что сервер жив, не заходя в интерфейс.\n• Шапка RIPSPACE перенесена внутрь карточки, у окна срезан нижний левый угол.\n• Кнопки «ПАТЧИ» и «СБРОС» остались в шапке на своих местах.\n\nПоиск\n• Теги гей-тематики блокируются по умолчанию: yaoi, bara, shounen-ai, gay, mlm, male/male, m2m, m4m, bl, twink и родственные варианты.\n• Блокировка работает при поиске, в подборках и при поиске по автору.",
+    "pub_date": "2026-11-30T14:47:26.016Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHZaS1dHTEVPaDA5WlN1bHJMZHpFejJNSmpjZ2xja2hkMHNmM0xBU09PcFVabFZlcHNrV2k4b0VqVG9DSnlZRGNZcVZrbVpRZnNEVEVRSFZpN1BvY0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3Mzg0CWZpbGU6UklQU1BBQ0VfMS41LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjUuMTEKbWFkL1N1NnlUL2NwYmEvZUphbzR0cCtTSEE0VmNXam41Y080cEx2dDkrb0J4dEdsOUFYMUJucmJuODQwNEhqWFh5UHUzUDhNZ2x4WE1EM1BuWU9mQ2c9PQo=",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.11_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHExaWtFdlBuVEVERDBmdTFtSytMc2VtNlhSQ0JmOGd2NUluUVUrZXIzUVdKMFlyK2xKSGMwdndpWVhxMzRNcFlWY0ZWaE5uc2Y5SFVyMjdtcDBYYWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5ODk3CWZpbGU6UklQU1BBQ0VfMS41LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjUuMTIKWG9TYjUxdjYyeVFlMitFMGk4YkFET2ZDNS9oelRVcHE5R0Fpb1J5TjkwOHdUcURYYzBoQmMveWlGdjRsdGxyWUkyckZsYVhydmVoYVRiZWswck1PQVE9PQo=",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.12_x64-setup.exe"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGxaTEFzRHk5aldUZ0RDNDdUMjFwNHh1UlJTMEJHbXUxU0ZSc2lRWnN5MU9CRHJHUndQL2N6TU5sWGJBS2h1OUdmZDdDUk9ZQUZiZytWVEpYUldQb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3Mzg0CWZpbGU6UklQU1BBQ0VfMS41LjExX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjUuMTEKZkt6QUV4QmZBRlIwNzRRS04yQkVudlVwNE9zdEJBb0NFUy8vNVRsU0NaODRRa1U5QjJQbEJCaGU5QWt0YUF3dVJoYnJZVVF2eXJwVDVpNHBqTlIyREE9PQo=",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.11_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHV5N0pya255U1FXaVVnS3pnWHRQdkpHWFNRWmlBOGtXRmNrRkV2N0JyVEdFWGY5TWlmWnl5TXhQeHo4R3R6SXVZc1VCckEyb1duTjVTZkhtUXNTQ0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5ODk3CWZpbGU6UklQU1BBQ0VfMS41LjEyX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjUuMTIKRkJudlJQdW52MmZ0RnVXcUdTOWtReUU2VjRSMGxaOVMxZDJPTGM4aEJOSUxOemU1V2c4V3FJRXlaZElnL1N5OU5XNkpLRGVwWC9MQnU2ZkZnNGplRFE9PQo=",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.12_x64_en-US.msi"
         }
     }
 }
