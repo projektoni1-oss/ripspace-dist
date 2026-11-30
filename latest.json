@@ -1,15 +1,15 @@
 {
-    "version": "1.5.8",
-    "notes": "RIPSPACE 1.5.8 — исправлен чёрный экран: если окно приложения стартовало скрытым или свёрнутым, анимация главной не проигрывала, и интерфейс оставался пустым. Теперь главная раскрывается принудительно, оболочка проверяет, что интерфейс ответил, и вместо пустого окна предлагает «Повторить запуск». Сервис-воркер переведён на «сеть в приоритете» — больше не отдаст старую страницу после обновления.",
-    "pub_date": "2026-11-29T23:42:00.158Z",
+    "version": "1.5.9",
+    "notes": "RIPSPACE 1.5.9 — самодиагностика: приложение перехватывает ошибки скриптов и промисов, замеряет время ключевых функций, снимает состояние интерфейса (видимость, прозрачность, размеры блоков, тема, настройки) и сохраняет последние снимки в state.json; события видны в окне «Дебаг».",
+    "pub_date": "2026-11-30T00:09:26.335Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZHR5azBrLytPSldYZUVRS0pLUDErMTFRemVZemM1NmxzczZZZEV6d2NGT0FjT0Q4OTBnZm1LT0FzaWU5c1Jhb1NmUVpPVDZkY0xkRzM4YlNRK01sT1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk1NjY1CWZpbGU6UklQU1BBQ0VfMS41LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS44Ci82REtYTDRQNXhnaE9raDNabENicTNYWWpDWnpvL1p5OTZMckxwUUtUOG92N01Ka3JTbEQzRzV4SzhTVXNDU0IxY3NwN25rMWlveHBzdldPTjdmTkJ3PT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.8_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZGtKTVZJTjd5MFJCYVlNUGFCTWc3Qk41YVNJUlM1N01SUUtTd2xqZVNVTi9jQUo4eEF5SnlmNkNJcURFZGNUSlJMaUZIUDlWcmJVZ0czTWtQL1ozR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MzI3CWZpbGU6UklQU1BBQ0VfMS41LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS45CnFON2JGZHJPQWxJYm8vVDVZZnBIWWdVWXlSNzYyK2w1cG5PUlpFNFUyQkRjWU9DWGsveFN1S3Z1Ylc0dU5Ldnk2MWJBVmxhSm1rWnVqRC9EZE9nVUFnPT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.9_x64-setup.exe"
         },
         "windows-x86_64-msi": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZG5JRFhXejNnMnIvK1Z4K3RQdnZ6d3ZENzhZM3FCa3NXa1RWbVBUZDNUL3pkYzcxbXpLc0VpUWtlTHhDY2ZNTXhVdzdRN2VOL041SHpBQ3BvRE9RT0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk1NjY1CWZpbGU6UklQU1BBQ0VfMS41LjhfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS44CnNtS045UkZBUHhpOGViSVpmTDNFRUJzc3gzREl6VkZnNkozS3RXQWZxOVdaZ08wVnZkSENQTys1ZXc2V1B2TFVjOS9CV1lVb1JrNkRIRHF1bGhyd0R3PT0K",
-            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.8_x64_en-US.msi"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcGpmRkpWUlQ0ZG9xRVFCRDlBNlY0VUk3Y1dGRU9kbXJqN2hrMHIyWnMvRmNBVXZVWmlZSVFna04xSmlqbjhPK0l6ejdkYU5oeUR2cFlWQWdJcTVDUVVtbVNzVEdBMmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk3MzI3CWZpbGU6UklQU1BBQ0VfMS41LjlfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNS45Ci9kaHlPclpCMWtuK2lHNFNSMGx3RFl3TTVESVZESW5SK0VoMS9IMEZYdi90alZ3MWlpRzQrZkhpakF5Wktjc1pJZmw3VDM2NTBHQlJRMzRDbjVGZURBPT0K",
+            "url": "https://projektoni1-oss.github.io/ripspace-dist/RIPSPACE_1.5.9_x64_en-US.msi"
         }
     }
 }
